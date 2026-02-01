@@ -1,0 +1,8 @@
+--find-links https://k2-fsa.github.io/icefall/piper_phonemize.html
+torch
+torchaudio
+vocos
+pydub
+jieba
+pypinyin
+piper-phonemize
